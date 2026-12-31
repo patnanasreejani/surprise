@@ -1,0 +1,317 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #c2e9fb,
+        #e2d1f9,
+        #fbc2eb,
+        #fce4ec
+    );
+
+    background-attachment: fixed;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+/* Main Heading */
+
+.main-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 38px;
+    color: #8e44ad;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #75527d;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* Envelope */
+
+.envelope {
+    width: 190px;
+    height: 130px;
+    background: #f8a5c2;
+    margin: 20px auto;
+    position: relative;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px #a65b9c55;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: float 2s ease-in-out infinite;
+}
+
+.envelope::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    border-left: 95px solid transparent;
+    border-right: 95px solid transparent;
+    border-top: 75px solid #f5c1d3;
+}
+
+.envelope-heart {
+    font-size: 38px;
+    z-index: 2;
+    margin-top: 30px;
+}
+
+.open {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    color: #8e44ad;
+    margin: 25px 0;
+}
+
+/* Buttons */
+
+.buttons {
+    margin: 25px 0;
+}
+
+button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px #00000020;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+}
+
+.y {
+    background: linear-gradient(135deg, #ff69a6, #e84393);
+}
+
+.b {
+    background: linear-gradient(135deg, #8e8df5, #6155d9);
+    margin-left: 15px;
+}
+
+/* Birthday Letter */
+
+.letter {
+    display: none;
+    width: 100%;
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 30px 25px;
+
+    background: linear-gradient(
+        145deg,
+        #fff4e8,
+        #ffe1ec
+    );
+
+    border: 2px solid #ffffff;
+    border-radius: 22px;
+
+    box-shadow: 0 12px 35px #8e44ad35;
+
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 30px;
+    color: #b83280;
+    margin-bottom: 18px;
+}
+
+.letter p {
+    color: #68445b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.top-heart {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.bottom-heart {
+    font-family: 'Dancing Script', cursive;
+    font-size: 23px;
+    color: #c44585;
+    margin-top: 20px;
+}
+
+.line {
+    width: 70px;
+    height: 3px;
+    background: #f48fb1;
+    margin: 0 auto 20px;
+    border-radius: 10px;
+}
+
+/* NO Message */
+
+.letter1 {
+    display: none;
+    background: #fff0f5;
+    padding: 25px;
+    width: 100%;
+    max-width: 350px;
+    margin: 20px auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px #8e44ad30;
+    animation: appear 0.8s ease;
+}
+
+.letter1 h2 {
+    font-family: 'Dancing Script', cursive;
+    color: #d63384;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.letter1 p {
+    color: #75527d;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.img img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px #00000020;
+}
+.birthday-photo {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.birthday-photo img {
+    width: 100%;
+    max-width: 280px;
+    height: 500px;
+    object-fit: cover;
+
+    border: 6px solid white;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 20px rgba(150, 70, 120, 0.25);
+
+    transition: 0.4s;
+}
+
+.birthday-photo img:hover {
+    transform: scale(1.04);
+}
+
+.birthday-photo p {
+    font-family: 'Dancing Script', cursive;
+    font-size: 23px;
+    color: #b83280;
+    margin-top: 15px;
+}
+/* Animations */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating Decorations */
+
+#animations {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.heart {
+    position: absolute;
+    bottom: 0;
+    animation: rise linear forwards;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Hide Music */
+
+audio {
+    display: none;
+}
+
+/* Mobile Design */
+
+@media (max-width: 480px) {
+
+    .main-title {
+        font-size: 32px;
+    }
+
+    .letter {
+        padding: 25px 18px;
+    }
+
+    .letter h2 {
+        font-size: 26px;
+    }
+
+    .letter p {
+        font-size: 13px;
+    }
+
+    .open {
+        font-size: 28px;
+    }
+
+}
